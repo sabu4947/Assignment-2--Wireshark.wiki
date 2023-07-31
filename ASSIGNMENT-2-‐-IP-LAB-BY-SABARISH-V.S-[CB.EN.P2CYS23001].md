@@ -58,5 +58,19 @@ Reason to ping localhost is just to check whether computer networking connection
 ![trace -w](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/bfe7de7c-9343-4474-92f5-19d1a5660838)
 
 
+a. Try tracert over google.com
+
+
+![trace google](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/7bdcd433-41c3-430a-8888-41ebac8ea68e)
+
+
+b. Type tracert -d google.com
+
+
+![trace -d](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/7d8429e4-7b08-4af8-9222-adb19d08c697)
+
+
+
+
 
 
