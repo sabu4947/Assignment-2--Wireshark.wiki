@@ -115,6 +115,16 @@ a. Use nslookup to find out the internet address of the domain amrita.edu.
 ![nslookup amrita](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/8ac3ad78-fbb4-4b4c-b624-cf52f0b3b90b)
 
 
+b. What is the mail exchanger for the domain google.com.
+
+
+![nslookup MX](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/90c01a2c-c633-4220-b4fd-c98043cda7f0)
+
+c. What is the name server for amrita.edu.
+
+![nslookup origin soa](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/78ca1df7-bfe2-4b72-9bf4-47b97516b462)
+
+
 
 
 
