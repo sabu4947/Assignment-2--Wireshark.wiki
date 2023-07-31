@@ -126,6 +126,18 @@ c. What is the name server for amrita.edu.
 
 
 
+**5.ARP and RARP**
+
+ARP denotes Address Resolution Protocol, retreives the receiver's physical address.
+RARP denoted Reverse Address Resolution Protocol, retreives computer's logical address from its available server.
+
+![arp](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/dc8252e3-37e1-490f-a1ff-aa6543a43666)
+
+![rarp](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/2299b2de-2023-447e-bb5e-1287477ad76d)
+
+
+
+
 
 
 
