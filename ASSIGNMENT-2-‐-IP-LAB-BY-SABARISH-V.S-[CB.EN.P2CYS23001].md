@@ -155,6 +155,16 @@ d. How do you add an arp entry in arpcache?
  arp -Ds 172.20.10.1 f6:65:a6:c7:26:64
 
 
+**6.TCPDUMP Tool**
+
+![tcpdump](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/9dbcebbe-86b1-46cc-9d60-75f22b59c97f)
+
+
+a. Using tcpdump, get the information about the general incoming network traffic with domain names.
+
+
+
+
 
 
 
