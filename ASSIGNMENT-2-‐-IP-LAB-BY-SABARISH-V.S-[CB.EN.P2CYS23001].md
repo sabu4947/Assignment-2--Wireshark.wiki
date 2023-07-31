@@ -23,7 +23,14 @@ b. By default, ping will send 4 packets to check the details, here you must send
 ![ping 8 packets](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/f30484ec-6ff2-43be-9368-4a99f716dcc7)
 
 
-The purpose of sending more packets, in our case it is 8 packets instead of the default 4) when using the ping command is to obtain a more RELIABLE and accurate measurement of the network's performance and latency to a specific destination, which in our case is google.com.
+The purpose of sending more packets, in our case it is 8 packets instead of the default 4 when using the ping command is to obtain a more RELIABLE and accurate measurement of the network's performance and latency to a specific destination, which in our case is google.com.
 
+
+c. Ping your local host. Explain the purpose of doing it.
+
+
+![ping lh](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/97df4224-2e6b-4dcf-add6-e5a68caa6726)
+
+Reason to ping localhost is just to check whether computer networking connection is working properly
 
 
