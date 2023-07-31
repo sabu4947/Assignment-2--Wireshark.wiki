@@ -148,6 +148,12 @@ b. How do you find the arp entries for a particular interface?
 
 c. How do delete an arp entry?
 
+ arp -d 172.20.10.1
+
+d. How do you add an arp entry in arpcache?
+
+ arp -Ds 172.20.10.1 
+
 
 
 
