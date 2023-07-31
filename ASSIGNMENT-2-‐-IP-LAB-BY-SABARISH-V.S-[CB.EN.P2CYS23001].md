@@ -82,6 +82,33 @@ Reason is different hosts are on different networks and we have to take longer p
 
 
 
+**3.Netstat command**
+
+![netstat help](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/ed07b8b9-347e-4be8-9c3b-ef9c5e38c533)
+
+
+a. Use netstat to display information about the routing table.
+
+netstat -r
+
+
+![netstat -r](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/8a63e353-29c0-4462-b78a-15a9c9eca883)
+
+
+b. Use netstat to display about ethernet statistics.
+
+netstat -s
+
+
+![netstat stat1](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/4e1f4aa7-0896-4558-987c-df7baafc0927)
+
+![netstat stat2](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/7f86d3b4-9bba-4f10-a034-2ca2aea4c332)
+
+
+
+
+
+
 
 
 
