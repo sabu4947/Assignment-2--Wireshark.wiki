@@ -105,6 +105,17 @@ netstat -s
 ![netstat stat2](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/7f86d3b4-9bba-4f10-a034-2ca2aea4c332)
 
 
+4.**Nslookup command**
+
+
+Nslookup is a command used mainly for troubleshooting DNS problems.
+
+a. Use nslookup to find out the internet address of the domain amrita.edu.
+
+![nslookup amrita](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/8ac3ad78-fbb4-4b4c-b624-cf52f0b3b90b)
+
+
+
 
 
 
