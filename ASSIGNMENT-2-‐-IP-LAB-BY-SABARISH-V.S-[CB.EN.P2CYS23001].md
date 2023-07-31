@@ -1,4 +1,4 @@
-**Ping **
+1. **Ping **
 
 ping is the primary TCP/IP command used to troubleshoot connectivity, reachability, and name resolution.
 
@@ -9,4 +9,21 @@ a. Use ping on google.com and document your results on the output you received. 
 
 
 ![ping google](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/f2835030-1f6c-457b-81c8-ef1245d0db80)
+
+
+* IP ADDRESS : [2404:6800:4002:82c::200e]
+* TIME TO LIVE : 95ms,88ms,99ms,115ms
+* ROUND TRIP TIME VALUE : Min->88ms, Max->115ms, Avg->99ms
+
+All the three value are mentioned in the above screenshot.
+
+b. By default, ping will send 4 packets to check the details, here you must send 8 packets to check the output over google.com. Explain the purpose of doing it.
+
+
+![ping 8 packets](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/f30484ec-6ff2-43be-9368-4a99f716dcc7)
+
+
+The purpose of sending more packets, in our case it is 8 packets instead of the default 4) when using the ping command is to obtain a more RELIABLE and accurate measurement of the network's performance and latency to a specific destination, which in our case is google.com.
+
+
 
