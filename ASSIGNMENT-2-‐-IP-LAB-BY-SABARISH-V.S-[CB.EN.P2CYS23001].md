@@ -141,6 +141,16 @@ a. Use arp command to find the gateway address and host systems hardware address
 
 ![arp address](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/65f4d633-fa16-4130-9fc1-2e9f1aba3ba1)
 
+b. How do you find the arp entries for a particular interface?
+
+![arp particlar interface](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/3aec5a16-45c0-4b46-8d96-4116f7a401e7)
+
+
+c. How do delete an arp entry?
+
+
+
+
 
 
 
