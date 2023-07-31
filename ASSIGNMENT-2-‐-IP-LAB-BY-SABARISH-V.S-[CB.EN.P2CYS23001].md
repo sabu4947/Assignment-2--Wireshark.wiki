@@ -187,6 +187,18 @@ a.Find the data transferred
 
 ![data wireshark](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/892a2358-ca44-4b28-bbe2-12abb679841c)
 
+b. Find the source and destination IP of that log.
+
+![source dest wireshark](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/40b5cf41-a0a5-4ed9-bc99-0d1c1cf0eb96)
+
+Source Address:192.168.31.89
+Destination Address:192.168.31.16
+
+c. Find the Data length (Bytes) and verify the checksum status on destination.
+
+![data length wire](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/6379e9cc-b03f-4183-a5f6-3a0969b6467f)
+
+
 
 
 
