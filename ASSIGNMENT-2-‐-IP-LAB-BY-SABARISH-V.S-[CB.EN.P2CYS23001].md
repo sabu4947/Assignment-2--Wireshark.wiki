@@ -198,6 +198,10 @@ c. Find the Data length (Bytes) and verify the checksum status on destination.
 
 ![data length wire](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/6379e9cc-b03f-4183-a5f6-3a0969b6467f)
 
+Checksum status on destination is verfied and it is "disabled".
+
+![checksum wireshark](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/e113950f-7dea-43f2-a75c-295e3a78b6ca)
+
 
 
 
