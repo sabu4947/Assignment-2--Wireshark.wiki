@@ -206,6 +206,10 @@ Checksum status on destination is verfied and it is "disabled".
 2. Now you have found that some kind of file has been downloaded by insider in
 unencrypted web traffic. Your task is to
 
+a. Find the name and type of file.
+
+Name->1.jpg
+
 
 
 
