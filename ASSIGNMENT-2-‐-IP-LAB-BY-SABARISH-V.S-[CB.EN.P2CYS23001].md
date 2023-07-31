@@ -34,3 +34,29 @@ c. Ping your local host. Explain the purpose of doing it.
 Reason to ping localhost is just to check whether computer networking connection is working properly
 
 
+**2.Traceroute command **
+
+
+![Tracert](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/2cc05f6e-b483-4fee-9943-85fa4765b318)
+
+
+-f option - Do not fragment packet
+
+
+![trace -f](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/4b1da91b-a4fd-4f34-8f5b-2b8d8c24b552)
+
+
+-q option - The '-q' option is used to set the number of queries per hop
+
+
+![trace -q](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/bbfb70e9-52dd-4c72-98e0-5122f280f629)
+
+
+-w option - The -w is used to set the response wait time in traceroute.
+
+
+![trace -w](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/bfe7de7c-9343-4474-92f5-19d1a5660838)
+
+
+
+
