@@ -152,7 +152,7 @@ c. How do delete an arp entry?
 
 d. How do you add an arp entry in arpcache?
 
- arp -Ds 172.20.10.1 
+ arp -Ds 172.20.10.1 f6:65:a6:c7:26:64
 
 
 
