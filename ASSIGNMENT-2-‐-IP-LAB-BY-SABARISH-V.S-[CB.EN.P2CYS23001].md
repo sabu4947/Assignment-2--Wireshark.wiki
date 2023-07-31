@@ -162,6 +162,16 @@ d. How do you add an arp entry in arpcache?
 
 a. Using tcpdump, get the information about the general incoming network traffic with domain names.
 
+![tcpdump -q](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/b02bb912-6adc-4fcd-8050-0fbcd5bbbbc7)
+
+
+b. Using tcpdump, get the information about the general incoming network traffic with ip address on specific interface.
+
+Get the interfaces available in the system.
+
+![tcp -list-interface](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/63dd3fb2-d1fc-4473-8a82-4b56e6ea61eb)
+
+
 
 
 
