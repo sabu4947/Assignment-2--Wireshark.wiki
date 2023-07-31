@@ -174,6 +174,23 @@ Get the interfaces available in the system.
 ![sudo specific interface](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/bc57c67b-8643-412e-ab33-d9cebc2d3f43)
 
 
+**7.WIRESHARK**
+
+![wireshark1](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/c7066bd6-375e-458a-a501-8ee27d612ac1)
+
+1.You, as a SOC analyst noted that someone tried to send information (PING) to unknown IP address, and you are suspecting some malicious information might transferred in it. Analyze the traffic file.
+
+![ping icmp wireshark](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/4d731b74-f492-40c7-90f0-2c83fd4c5e8e)
+
+
+a.Find the data transferred
+
+![data wireshark](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/892a2358-ca44-4b28-bbe2-12abb679841c)
+
+
+
+
+
 
 
 
