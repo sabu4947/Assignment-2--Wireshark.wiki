@@ -203,6 +203,10 @@ Checksum status on destination is verfied and it is "disabled".
 ![checksum wireshark](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/e113950f-7dea-43f2-a75c-295e3a78b6ca)
 
 
+2. Now you have found that some kind of file has been downloaded by insider in
+unencrypted web traffic. Your task is to
+
+
 
 
 
