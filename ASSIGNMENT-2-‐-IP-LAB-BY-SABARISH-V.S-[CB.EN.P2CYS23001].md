@@ -70,6 +70,17 @@ b. Type tracert -d google.com
 ![trace -d](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/7d8429e4-7b08-4af8-9222-adb19d08c697)
 
 
+1. How many hops is your machine away from google.com?
+
+Answer- 17
+
+2.Wait for a while and execute the same command again. Is the output the same as the first time? Observe and compare the difference and explain the reason.
+
+Answer- No
+
+Reason is different hosts are on different networks and we have to take longer paths to get there. Different providers have their own rules about whose traffic they are willing to carry, so the path you take may be chosen for business reasons, not necessarily because it's the shortest.
+
+
 
 
 
