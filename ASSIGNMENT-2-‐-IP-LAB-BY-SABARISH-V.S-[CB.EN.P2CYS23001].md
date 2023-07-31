@@ -135,6 +135,13 @@ RARP denoted Reverse Address Resolution Protocol, retreives computer's logical a
 
 ![rarp](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/2299b2de-2023-447e-bb5e-1287477ad76d)
 
+a. Use arp command to find the gateway address and host systems hardware address.
+
+    arp -en
+
+![arp address](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/65f4d633-fa16-4130-9fc1-2e9f1aba3ba1)
+
+
 
 
 
