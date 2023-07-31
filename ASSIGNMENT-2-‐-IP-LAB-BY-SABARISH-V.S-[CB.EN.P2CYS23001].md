@@ -171,6 +171,9 @@ Get the interfaces available in the system.
 
 ![tcp -list-interface](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/63dd3fb2-d1fc-4473-8a82-4b56e6ea61eb)
 
+![sudo specific interface](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/bc57c67b-8643-412e-ab33-d9cebc2d3f43)
+
+
 
 
 
