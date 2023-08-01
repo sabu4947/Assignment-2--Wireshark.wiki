@@ -256,6 +256,17 @@ a. Analyze the captured WPA handshake from this traffic and report in detail abo
 
 ![wpa handshake wireshark](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/25dc09a5-6b94-4396-a854-5f9dc6f11bd5)
 
+b. Geo locate all the endpoint of wireless devices:
+
+![geolocation ](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/30cb8e64-fe45-490f-8487-76b1617f3516)
+
+![geo map](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/783fc668-f4fc-49af-82da-c771985681c5)
+
+c. Analyze the protocol level information transfer between wireless devices:
+
+![protocol level info](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/e8ffdb6d-8d0f-408c-a6a8-ec77a6858bd7)
+
+
 
 
 
