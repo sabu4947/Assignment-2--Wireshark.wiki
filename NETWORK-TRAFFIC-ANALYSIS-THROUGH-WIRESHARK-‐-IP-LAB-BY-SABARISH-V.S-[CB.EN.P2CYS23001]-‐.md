@@ -233,6 +233,34 @@ Hostname: Apache/2.4.25 (Debian)
 
 3. Based upon their activities, auditing team has started investigation against them and found that the insider passed some sensitive information via call to someone. The traffic has been captured.
 
+a. Analyze the traffic and find those conversations and extract the sensitive information in it:
+
+
+![sip wireshark](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/ef13ed6a-9f2e-4c7f-99e0-9cd1d1eb3ecf)
+
+2. Click telephony and select VOIP calls:
+
+![image](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/bc2ac8f6-a47e-47d6-9cbf-fd4e45a7be15)
+
+**3. To play the VoIP Call Uncheck the Limit Display Filter, Click Play Stream. **
+
+![image](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/f0344e92-e1ef-4019-bad1-8bfb2bc72250)
+
+b. Find the call-ID when the status of the call is ringing.
+
+![call id](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/c6d3538d-cee1-4c5e-95f7-7d5b569eda88)
+
+4. On further investigation, you have a suspect on some wireless device communications. List out the Bluetooth devices communications from this traffic and find the details about native Bluetooth adapter.
+
+a. Analyze the captured WPA handshake from this traffic and report in detail about it to your administrator.
+
+![wpa handshake wireshark](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/25dc09a5-6b94-4396-a854-5f9dc6f11bd5)
+
+
+
+
+
+
 
 
 
