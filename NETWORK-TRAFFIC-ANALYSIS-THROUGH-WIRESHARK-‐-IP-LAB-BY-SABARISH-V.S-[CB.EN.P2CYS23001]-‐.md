@@ -224,6 +224,21 @@ b. Export that file from that web traffic, then analyze the file for any secret 
 ![pic wireshark](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/97302fa8-a14b-4651-ae0f-eeb735678c3e)
 
 
+c. Find the hostname in which the file is stored.
+
+Hostname: Apache/2.4.25 (Debian)
+
+![host name wireshark](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/ad66f613-ce16-40d3-b4b8-47aa144c2183)
+
+
+3. Based upon their activities, auditing team has started investigation against them and found that the insider passed some sensitive information via call to someone. The traffic has been captured.
+
+
+
+
+
+
+
 
 
 
