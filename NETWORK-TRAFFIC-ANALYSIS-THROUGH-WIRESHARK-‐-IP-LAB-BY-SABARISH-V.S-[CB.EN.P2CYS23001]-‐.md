@@ -206,9 +206,25 @@ Checksum status on destination is verfied and it is "disabled".
 2. Now you have found that some kind of file has been downloaded by insider in
 unencrypted web traffic. Your task is to
 
+![name type wireshark](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/9046bb3f-6cdd-44ba-ae13-0b53f45ad886)
+
+
 a. Find the name and type of file.
 
 Name->1.jpg
+
+Type: image/jpeg
+
+![type wireshark](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/a5f8ac5f-29c4-4ac4-9869-9751438078bd)
+
+b. Export that file from that web traffic, then analyze the file for any secret information.
+
+![export wireshark](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/78c00e06-d7ee-4b30-9a4b-0fa6f37b77c4)
+
+![pic wireshark](https://github.com/sabu4947/Assignment-2--Wireshark/assets/54542719/97302fa8-a14b-4651-ae0f-eeb735678c3e)
+
+
+
 
 
 
